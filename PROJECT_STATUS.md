@@ -114,7 +114,7 @@ Preparación de publicación por JMF: autoría, copyright, texto GPL completo, p
 - README reorganizado como guía de uso y este documento como estado/plan de trabajo.
 - Descripción del permiso de red acortada para cumplir el límite del validador de Extensions.
 
-Los modos manual y Previous names siguen disponibles con las restricciones del README. La nueva nomenclatura no migra assets antiguos.
+Los modos manual y Previous names siguen disponibles con las restricciones de la [guía completa](GUIDE_ES.md#nombres-y-actualización-desde-0113). La nueva nomenclatura no migra assets antiguos.
 
 ## Decisiones que se mantienen
 
@@ -198,10 +198,10 @@ LOD, colisiones UCX, sockets, groom, Control Rig, retargeting automático, tradu
 
 ## Preparación del repositorio
 
-El código, README, este estado, tests y script de empaquetado están preparados para incorporarse a Git. No se ha creado ni publicado un repositorio como parte de esta actualización.
+El proyecto está publicado en [Sparda15/modern-send2ue](https://github.com/Sparda15/modern-send2ue), con una [prerelease v0.1.21](https://github.com/Sparda15/modern-send2ue/releases/tag/v0.1.21). El README ofrece un resumen en inglés y español; la guía de uso y desarrollo está en [GUIDE_ES.md](GUIDE_ES.md).
 
 Mantenedor confirmado: **JMF**. Licencia GPL-3.0-or-later con texto completo en LICENSE, créditos en AUTHORS.md, manifiesto y cabeceras SPDX coherentes. Las guías CONTRIBUTING.md y PUBLISHING.md, el historial CHANGELOG.md y las plantillas GitHub acompañan al código. El empaquetador produce un instalador y, con `--source`, un ZIP limpio para Git.
 
-Pendiente: crear el repositorio y sus enlaces reales, configurar la identidad pública de los commits, elegir alojamiento de releases y completar la matriz real de Unreal. No se publica correo personal ni se inventan URLs. No subir cachés de prueba ni archivos exportados.
+Pendiente: completar la matriz real de Unreal. El repositorio, los enlaces y las releases ya están publicados; los commits usan JMF y el correo noreply de GitHub. No subir cachés de prueba ni archivos exportados.
 
 Al actualizar este documento, separar siempre: implementación disponible, prueba automatizada local, prueba real en Unreal y trabajo pendiente.

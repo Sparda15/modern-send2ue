@@ -24,7 +24,7 @@ python -m unittest discover -s tests -v
 python tools/package.py
 ```
 
-Los tests de integración del parser se omiten si aún no existen sus fixtures generados. Para una comprobación completa, ejecuta primero los scripts Blender 5.3 indicados en [README.md](README.md#estructura-y-desarrollo), y repite después los unitarios. Blender 4.x no sirve como validación de esta extensión.
+Los tests de integración del parser se omiten si aún no existen sus fixtures generados. Para una comprobación completa, ejecuta primero los scripts Blender 5.3 indicados en la [guía de desarrollo](GUIDE_ES.md#estructura-y-desarrollo), y repite después los unitarios. Blender 4.x no sirve como validación de esta extensión.
 
 Valida el ZIP con el ejecutable de Blender objetivo:
 

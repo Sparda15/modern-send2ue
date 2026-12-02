@@ -25,7 +25,7 @@ El repositorio público es [Sparda15/modern-send2ue](https://github.com/Sparda15
 
 El nombre del repositorio es `modern-send2ue`; el identificador de instalación de Blender sigue siendo `modern_send2ue`. Descripción:
 
-> Blender extension for sending meshes, animations and materials to Unreal Engine through glTF and Interchange. By JMF.
+> EN: Send meshes, animations and materials from Blender to Unreal Engine via GLB/Interchange. | ES: Envía mallas, animaciones y materiales de Blender a Unreal Engine mediante GLB/Interchange. By / Por JMF.
 
 Topics: `blender`, `blender-extension`, `unreal-engine`, `python`, `gltf`, `interchange`, `pipeline-tools`.
 
@@ -33,7 +33,7 @@ La identidad de Git se configura **solo para este repositorio** con el nombre `J
 
 Revisa `git status --short` antes de añadir archivos. Se incluyen `modern_send2ue/` (también sus diagramas), `tests/`, `tools/`, `.github/`, los `.md`, `LICENSE`, `.gitignore` y `.gitattributes`. Se excluyen `dist/`, `test_cache/`, logs y configuración local. No añadas proyectos Unreal, fuentes GLB temporales, cachés ni escenas privadas.
 
-Mantén alineados los enlaces del manifiesto, README y este documento. No cambies `id = "modern_send2ue"` para una simple actualización: eso crearía otra identidad de extensión.
+Mantén alineados los enlaces del manifiesto, README y este documento. El README resume el proyecto primero en inglés y después en español; la documentación técnica completa se conserva en [GUIDE_ES.md](GUIDE_ES.md). No cambies `id = "modern_send2ue"` para una simple actualización: eso crearía otra identidad de extensión.
 
 ## Release instalable
 

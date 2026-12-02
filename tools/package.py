@@ -15,7 +15,7 @@ manifest = tomllib.loads((root / "modern_send2ue" / "blender_manifest.toml").rea
 suffix = "-source" if args.source else ""
 destination = root / "dist" / f"modern_send2ue{suffix}-{manifest['version']}.zip"
 destination.parent.mkdir(exist_ok=True)
-docs = ("README.md", "PROJECT_STATUS.md", "MATERIALS.md", "AUTHORS.md", "LICENSE", "CHANGELOG.md",
+docs = ("README.md", "GUIDE_ES.md", "PROJECT_STATUS.md", "MATERIALS.md", "AUTHORS.md", "LICENSE", "CHANGELOG.md",
         "CONTRIBUTING.md", "PUBLISHING.md")
 with ZipFile(destination, "w", ZIP_DEFLATED) as archive:
     for path in sorted((root / "modern_send2ue").iterdir()):
