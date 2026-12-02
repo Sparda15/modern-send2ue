@@ -1,0 +1,18 @@
+schema_version = "1.0.0"
+id = "modern_send2ue"
+version = "0.1.21"
+name = "Modern Send2UE"
+tagline = "Send GLB assets to an Unreal Editor through Interchange"
+maintainer = "JMF"
+type = "add-on"
+website = "https://github.com/Sparda15/modern-send2ue"
+support = "https://github.com/Sparda15/modern-send2ue/issues"
+tags = ["Import-Export"]
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 JMF"]
+
+[permissions]
+network = "Discover Unreal Editors and run imports over the local network"
+files = "Write temporary GLB exports for Unreal Editor to import"
+clipboard = "Copy export and validation reports to the clipboard"

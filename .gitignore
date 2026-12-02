@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+test_cache/
+dist/
+*.blend1
+*.blend2
+
+# Local test output and editor/OS files
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Local credentials and tool configuration
+.env
+.env.*
+!.env.example
+.codex/
+.agents/
+.aws/
