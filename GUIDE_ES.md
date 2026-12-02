@@ -306,4 +306,4 @@ Documentación técnica:
 - [Pipeline de mallas UE 5.6](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/InterchangeGenericMeshPipeline?application_version=5.6): combinación de partes por Skeleton.
 - [Pipeline de mallas UE 5.8](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/InterchangeGenericMeshPipeline?application_version=5.8) y [enum de combinación](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/InterchangeCombineSkeletalMeshesBehavior): adaptación al nuevo selector de combinación.
 
-Copyright © 2026 **JMF**. Licencia: **GPL-3.0-or-later**; texto completo en [LICENSE](LICENSE). El manifiesto declara archivos para las fuentes GLB, red para descubrir/conectar con Unreal y portapapeles para copiar informes. No se publica un correo personal.
+Copyright © 2026 **JMF**. Licencia: **GPL-3.0-or-later**; texto completo en [LICENSE](LICENSE). 
